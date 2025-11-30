@@ -1,4 +1,6 @@
+# Cloudflare Pages Configuration
+# For Pages, the build output directory is specified in the dashboard settings
+# This file is mainly for reference - Pages will auto-deploy the dist folder
 name = "bullshit-store"
 compatibility_date = "2024-01-01"
-pages_build_output_dir = "dist"
 
