@@ -1,6 +1,12 @@
 # Cloudflare Pages Configuration
-# For Pages, the build output directory is specified in the dashboard settings
-# This file is mainly for reference - Pages will auto-deploy the dist folder
+# IMPORTANT: Remove the "Deploy command" from Cloudflare Pages dashboard settings!
+# Pages automatically deploys the dist folder - no deploy command needed.
+
 name = "bullshit-store"
 compatibility_date = "2024-01-01"
+
+# Only needed if you're using wrangler CLI directly (not recommended for Pages)
+# For dashboard deployments, remove the deploy command instead
+[assets]
+directory = "./dist"
 
